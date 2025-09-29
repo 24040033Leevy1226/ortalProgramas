@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora con Botones</title>
+  <link rel="stylesheet" href="style/calc.css">
+  <script src="js/ccl.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Calculadora Básica</h2>
+
+    <label for="num1">Primer número:</label>
+    <input type="number" id="num1" placeholder="Escribe el primer número">
+
+    <label for="num2">Segundo número:</label>
+    <input type="number" id="num2" placeholder="Escribe el segundo número">
+
+    <div class="buttons">
+      <button onclick="calcular('+')">➕</button>
+      <button onclick="calcular('-')">➖</button>
+      <button onclick="calcular('*')">✖️</button>
+      <button onclick="calcular('/')">➗</button>
+    </div>
+
+    <label for="resultado">Resultado:</label>
+    <input type="text" id="resultado" readonly placeholder="Resultado">
+  </div>
+
+  
+</body>
+</html>

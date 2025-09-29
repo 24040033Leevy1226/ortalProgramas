@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Cuadrado</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      animation: fondoRGB 10s ease infinite;
+      background-size: 200% 200%;
+    }
+
+    @keyframes fondoRGB {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 30px 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      text-align: center;
+      width: 350px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    }
+
+    h2 {
+      color: #444;
+      margin-bottom: 25px;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+      color: #555;
+      text-align: left;
+      margin-left: 10%;
+    }
+
+    input {
+      width: 80%;
+      padding: 12px;
+      margin-bottom: 18px;
+      font-size: 16px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input:focus {
+      border-color: #667eea;
+      box-shadow: 0 0 6px rgba(102, 126, 234, 0.5);
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #5a67d8, #6b46c1);
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>🔢 Calculadora de Cuadrado</h2>
+
+    <label for="numero">Número:</label>
+    <input type="number" id="numero" placeholder="Ingresa un número">
+
+    <label for="resultado">Resultado:</label>
+    <input type="text" id="resultado" readonly placeholder="Aquí aparece el cuadrado">
+
+    <button onclick="calcularCuadrado()">Calcular</button>
+  </div>
+
+  <script>
+    function calcularCuadrado() {
+      const numero = parseFloat(document.getElementById("numero").value);
+      const resultado = document.getElementById("resultado");
+
+      if (isNaN(numero)) {
+        alert("⚠️ Por favor, ingresa un número válido.");
+        resultado.value = "";
+        return;
+      }
+
+      resultado.value = (numero * numero).toFixed(2);
+    }
+  </script>
+
+</body>
+</html>

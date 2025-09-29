@@ -1,0 +1,152 @@
+/* ============================= */
+/*        Estilos Generales      */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #4adede, #ff9a8b);
+  background-size: 800% 800%;
+  animation: moverFondo 15s ease infinite;
+  text-align: center;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* ============================= */
+/*         Animación Fondo       */
+/* ============================= */
+@keyframes moverFondo {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ============================= */
+/*           Título              */
+/* ============================= */
+.titulo {
+  color: #fff;
+  text-shadow: 2px 2px 15px rgba(0,0,0,0.6);
+  padding: 40px 20px;
+  font-size: clamp(2rem, 5vw, 4rem); /* Tamaño responsive */
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* ============================= */
+/*          Botonera             */
+/* ============================= */
+.botonera {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.btn {
+  border: none;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.35);
+}
+
+/* Colores degradados */
+.calc { background: linear-gradient(45deg, #0f0c0b, #ff0a79); }
+.emp  { background: linear-gradient(45deg, #36d1dc, #5b86e5); }
+.cuad { background: linear-gradient(45deg, #56ab2f, #c5dfa5); }
+.inicio { background: linear-gradient(45deg, #00c6ff, #0072ff); }
+
+/* ============================= */
+/*      Contenedor central       */
+/* ============================= */
+.contenedor {
+  background: rgba(255, 255, 255, 0.95);
+  width: 90%;
+  max-width: 900px;
+  height: 550px;
+  margin: 20px auto 40px auto;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  overflow: hidden;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ============================= */
+/*           Iframe              */
+/* ============================= */
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 20px;
+}
+
+/* ============================= */
+/*        Contenedor Responsive  */
+/* ============================= */
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ============================= */
+/*       Media Queries           */
+/* ============================= */
+@media (max-width: 768px) {
+  .titulo {
+    font-size: clamp(1.5rem, 6vw, 3rem);
+    padding: 25px 10px;
+  }
+
+  .btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+
+  .contenedor {
+    height: 450px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo {
+    font-size: clamp(1.2rem, 7vw, 2.5rem);
+    padding: 20px 5px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .contenedor {
+    height: 400px;
+    padding: 10px;
+  }
+}
